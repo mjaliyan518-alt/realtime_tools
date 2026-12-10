@@ -21,3 +21,10 @@ ROS2 Distro | Branch | Build status | API Documentation | Package Build
 
 ## Acknowledgements
 The project has received major contributions from companies and institutions [listed on control.ros.org](https://control.ros.org/rolling/doc/acknowledgements/acknowledgements.html)
+## Practical GitHub Exercise
+
+This project was forked and cloned
+as part of a Git and GitHub practical assignment.
+
+Changes were made locally and pushed
+to my GitHub repository.
